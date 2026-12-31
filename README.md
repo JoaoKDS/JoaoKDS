@@ -25,9 +25,21 @@ Conheci a rotina da Cerâmica Friburgo fazendo entregas como motorista. Mais tar
 
 ## Análise de desempenho em provas
 
-Desenvolvi um painel em **Python e Streamlit** que reúne indicadores e gráficos para comparar as notas de diferentes provas.
+Desenvolvi um dashboard interativo em **Python, Pandas e Streamlit** para analisar o desempenho dos alunos, comparar disciplinas e simular diferentes critérios de aprovação.
 
-[Ver o código do painel](https://github.com/JoaoKDS/Projeto-de-an-lise-de-desempenho-de-provas)
+O painel apresenta indicadores de média, mediana, aprovação, distribuição de notas e ranking de desempenho. Na base analisada, identifiquei que todas as notas abaixo de 6,0 estavam concentradas em Matemática.
+
+<p align="center">
+  <a href="https://github.com/JoaoKDS/analise-desempenho-provas">
+    <img 
+      src="https://raw.githubusercontent.com/JoaoKDS/analise-desempenho-provas/main/docs/imagens/visao-geral.webp"
+      alt="Dashboard de desempenho em provas"
+      width="700"
+    />
+  </a>
+</p>
+
+[Ver projeto completo](https://github.com/JoaoKDS/analise-desempenho-provas)
 
 ## Tecnologias que uso
 
