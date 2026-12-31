@@ -1,61 +1,41 @@
- <div align="center">
-  <h1>Olá, eu sou o João Vitor! 👋</h1>
-  <h3>💻 Desenvolvedor Backend Júnior | Java • Spring Boot • PostgreSQL • JavaScript </h3>
+<h1 align="center">Olá, eu sou o João Vitor! 👋</h1>
 
-  <p>
-    Desenvolvedor em formação, apaixonado por tecnologia e pela criação de soluções através da programação.
-  </p>
+<p align="center"><strong>Back-end com Java e Spring Boot · Análise de dados</strong></p>
 
-  <a href="https://github.com/JoaoKDS">
-    <img src="https://img.shields.io/badge/GitHub-JoaoKDS-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/joao-vitor-krahembuhl-dos-santos-127b94320/">
-    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-</div>
+<p align="center">Campinas, SP · <a href="https://www.linkedin.com/in/joaovitor-krahembuhl/">LinkedIn</a> · <a href="mailto:jvskrahembuhl@gmail.com">jvskrahembuhl@gmail.com</a></p>
 
----
+Sou **analista de backoffice júnior na Maminfo**, do grupo Evernex. Acompanho cerca de 25 chamados por dia, confiro dados e preparo relatórios para as operações na América Latina. No contato com a equipe do México, uso o espanhol.
 
-### 🚀 Sobre mim
+Busco minha primeira oportunidade como **desenvolvedor back-end júnior** e também estou aberto a vagas de **backoffice com foco em dados**.
 
-- 💼 Aberto a oportunidades como **Desenvolvedor Backend Júnior**.
-- 🌱 Aprimorando meus conhecimentos em Java, Spring Boot, APIs REST e PostgreSQL.
-- 🛠️ Desenvolvendo projetos práticos com integração entre frontend, backend e banco de dados.
-- 📊 Também tenho conhecimentos em análise de dados, Python, SQL, Power BI e Excel.
-- 🎯 Buscando evoluir continuamente e construir soluções eficientes para problemas reais.
+## Cerâmica Friburgo · Catálogo e orçamentos
 
-### 🧰 Tecnologias e ferramentas
+Conheci a rotina da Cerâmica Friburgo fazendo entregas como motorista. Mais tarde, desenvolvi o site da empresa. Nele, o cliente informa a área da obra, estima a quantidade de peças e escolhe os produtos. O site monta o pedido de orçamento para o cliente revisar e enviar pelo WhatsApp.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,react,js,html,css,python,git,github,vscode" alt="Tecnologias"/>
-</div>
+[API em Java](https://github.com/JoaoKDS/ceramica-friburgo-backend) · [Front-end em React](https://github.com/JoaoKDS/ceramica-friburgo-frontend) · [Galeria completa](https://github.com/JoaoKDS/ceramica-friburgo-frontend#conheça-a-aplicação)
 
-### 📊 Estatísticas do GitHub
+| Página inicial | Pedido de orçamento |
+| :--- | :--- |
+| [![Página inicial da Cerâmica Friburgo com acesso ao catálogo](https://raw.githubusercontent.com/JoaoKDS/ceramica-friburgo-frontend/main/inicio.webp)](https://github.com/JoaoKDS/ceramica-friburgo-frontend/blob/main/inicio.webp) | [![Produtos, quantidades e opção de envio do orçamento pelo WhatsApp](https://raw.githubusercontent.com/JoaoKDS/ceramica-friburgo-frontend/main/orcamento.webp)](https://github.com/JoaoKDS/ceramica-friburgo-frontend/blob/main/orcamento.webp) |
 
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=JoaoKDS&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub"/>
+**Como separei o catálogo do orçamento**
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoKDS&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas"/>
-</div>
+- **Na API**, usei Java 21, Spring Boot e PostgreSQL. A consulta ao catálogo é pública. Para cadastrar, editar ou remover produtos, a equipe precisa se autenticar.
+- **No navegador**, o React mantém a seleção de produtos e as quantidades. O cliente pode fechar a página e voltar depois. A lista só vai para a cerâmica quando ele envia a mensagem pelo WhatsApp.
 
-### 📌 Projetos
+## Análise de desempenho em provas
 
-Confira meus repositórios para acompanhar meus projetos de desenvolvimento, estudos e aplicações práticas.
+Desenvolvi um painel em **Python e Streamlit** que reúne indicadores e gráficos para comparar as notas de diferentes provas.
 
-<div align="center">
-  <a href="https://github.com/JoaoKDS?tab=repositories">
-    <img src="https://img.shields.io/badge/Ver%20meus%20repositórios-181717?style=for-the-badge&logo=github" alt="Meus repositórios"/>
-  </a>
-</div>
+[Ver o código do painel](https://github.com/JoaoKDS/Projeto-de-an-lise-de-desempenho-de-provas)
 
-### 📫 Entre em contato
+## Tecnologias que uso
 
-- 📧 **E-mail:** jvskrahembuhl@gmail.com
-- 💼 **LinkedIn:** [João Vitor Krahembuhl dos Santos](https://www.linkedin.com/in/joao-vitor-krahembuhl-dos-santos-127b94320/)
-- 📸 **Instagram:** [@jvkrahembuhl](https://www.instagram.com/jvkrahembuhl/)
+| Área | Tecnologias e ferramentas |
+| :--- | :--- |
+| Back-end | Java, Spring Boot, Spring Data JPA, Spring Security, Maven |
+| Dados | SQL, PostgreSQL, Python, pandas, Streamlit, Power BI, Excel |
+| Front-end | React, JavaScript, Vite, HTML, CSS |
+| Ferramentas | Git, GitHub, Docker, IntelliJ IDEA, VS Code |
 
----
-
-<div align="center">
-  <i>“A evolução acontece quando transformamos conhecimento em prática.”</i>
-</div>
+[Ver todos os repositórios →](https://github.com/JoaoKDS?tab=repositories)
